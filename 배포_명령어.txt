@@ -1,0 +1,37 @@
+# ============================================
+# GitHub 저장소에 업로드하기
+# 저장소: https://github.com/kimjaeh113/my-awesome-shoppingmall.git
+# ============================================
+
+# 1. 프로젝트 폴더로 이동
+cd D:\Development\jaehyun\workspace\cursorworkspace\cursorstudy\v0enterprise\my-app
+
+# 2. Git 저장소 초기화 (처음 한 번만, 이미 되어있으면 생략)
+git init
+
+# 3. 모든 파일 추가
+git add .
+
+# 4. 첫 번째 커밋 만들기
+git commit -m "Initial commit: VESTURE website"
+
+# 5. GitHub 저장소 연결
+git remote add origin https://github.com/kimjaeh113/my-awesome-shoppingmall.git
+
+# 만약 이미 origin이 있다면 다음 명령어로 변경:
+# git remote set-url origin https://github.com/kimjaeh113/my-awesome-shoppingmall.git
+
+# 6. 메인 브랜치로 이름 변경
+git branch -M main
+
+# 7. GitHub에 업로드
+git push -u origin main
+
+# ============================================
+# 이후 코드 수정할 때마다 사용하는 명령어
+# ============================================
+# git add .
+# git commit -m "수정 내용 설명"
+# git push
+# ============================================
+
